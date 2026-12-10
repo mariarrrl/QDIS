@@ -1,0 +1,7 @@
+﻿Dimension,Score,Weight,Weighted Score
+Completeness,100.0,0.2,20.0
+Uniqueness,100.0,0.15,15.0
+Referential Integrity,100.0,0.2,20.0
+Domain Validity,100.0,0.2,20.0
+Temporal Validity,100.0,0.1,10.0
+Business Consistency,88.05970149253731,0.15,13.208955223880597

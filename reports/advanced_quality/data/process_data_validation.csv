@@ -1,0 +1,9 @@
+﻿Validation,Actual,Expected,Difference,Result
+Total processes,50.0,50.0,0.0,PASS
+Unique process IDs,50.0,50.0,0.0,PASS
+Total KPIs,100.0,100.0,0.0,PASS
+Total measurements,10000.0,10000.0,0.0,PASS
+Total non-conformities,187.0,187.0,0.0,PASS
+Total CAPA,169.0,169.0,0.0,PASS
+Total FMEA risks,100.0,100.0,0.0,PASS
+Total recorded COPQ,150681.0,150681.0,0.0,PASS

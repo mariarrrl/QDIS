@@ -1,0 +1,6 @@
+﻿company_id,company_name,industry,Total_KPIs,Total_Measurements,Evaluated_Measurements,OOS_Count,Stable_KPIs,Stability_Evaluable,Total_NCs,Closed_NCs,Pending_NCs,Total_CAPA,Closed_CAPA,Pending_CAPA,Overdue_CAPA,Deadline_Evaluable,Closed_On_Time,Total_Risks,Valid_Risks,Investigation_Required,Total_COPQ
+1,Pharma Solutions,Pharmaceutical,20,2000,2000,40,0,20,40,20,20,31,21,10,10,21,8,20,20,6,23995.77
+2,AutoTech,Automotive,20,2000,2000,33,0,20,33,14,19,33,20,13,13,20,11,20,20,10,28078.47
+3,Global Logistics,Logistics,20,2000,2000,38,1,20,38,17,21,35,21,14,14,21,10,20,20,9,43054.4
+4,Food Quality,Food,20,2000,2000,45,1,20,45,27,18,39,26,13,13,26,10,20,20,11,24535.07
+5,Digital Solutions,Technology,20,2000,2000,31,1,20,31,16,15,31,18,13,13,18,6,20,20,9,31017.29

@@ -1,0 +1,6 @@
+﻿Validation,Actual,Expected,Result
+Consolidated recommendation count,190,190,PASS
+Unique consolidated IDs,190,190,PASS
+Missing recommendations,0,0,PASS
+Unexpected recommendations,0,0,PASS
+Duplicated recommendations,0,0,PASS

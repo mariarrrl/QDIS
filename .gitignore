@@ -1,0 +1,56 @@
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# R environments
+renv/library/
+renv/staging/
+renv/cache/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# External and confidential data
+data/raw/
+data/processed/external/
+database/qdis_external.db*
+reports/data_import/
+
+# Temporary database files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Testing
+.coverage
+htmlcov/
+
+
+/dashboard/tests/

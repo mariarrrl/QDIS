@@ -1,0 +1,2 @@
+﻿Train_Records,Test_Records,Detected_Anomalies,Anomaly_Rate,OOS_Records,Anomaly_OOS_Overlap,Temporal_Cutoff
+7400,1900,93,0.04894736842105263,55,50,2026-03-23

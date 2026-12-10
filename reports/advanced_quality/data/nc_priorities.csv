@@ -1,0 +1,11 @@
+﻿nc_id,company_name,department_name,process_name,severity,status,detected_date,pending_age_days,root_cause,cost
+178,Digital Solutions,Operations,Capacity Planning,Critical,Open,2026-01-03,326.0,Insufficient training,6958.88
+94,Global Logistics,Operations,Resource Planning,Critical,In Progress,2026-02-19,279.0,Human error,8106.01
+47,AutoTech,Production,Welding,Critical,In Progress,2026-03-04,266.0,Process variation,3202.62
+176,Digital Solutions,Customer Support,Issue Resolution,Critical,In Progress,2026-03-19,251.0,Insufficient training,2255.73
+107,Global Logistics,Quality,Service Audits,Critical,In Progress,2026-04-04,235.0,Equipment malfunction,7919.52
+56,AutoTech,Logistics,Inventory Management,Critical,In Progress,2026-04-04,235.0,Process variation,2513.46
+93,Global Logistics,Operations,Order Processing,Critical,In Progress,2026-04-09,230.0,Maintenance failure,6021.59
+187,Digital Solutions,Quality,Quality Assurance,High,Open,2026-01-17,312.0,Process variation,1722.43
+104,Global Logistics,Quality,Service Audits,High,Open,2026-01-18,311.0,Human error,1175.85
+144,Food Quality,Logistics,Storage Management,High,In Progress,2026-01-28,301.0,Human error,1065.9

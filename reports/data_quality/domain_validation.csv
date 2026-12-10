@@ -1,0 +1,16 @@
+﻿Table,Rule,Checked,Valid,Invalid,Validity %,Result
+kpis,Valid KPI direction,100,100,0,100.0,PASS
+kpis,Coherent specification limits,100,100,0,100.0,PASS
+kpis,Required specification limits,100,100,0,100.0,PASS
+kpis,Target within specification limits,100,100,0,100.0,PASS
+measurements,Finite numerical measurements,10000,10000,0,100.0,PASS
+measurements,Percentage between 0 and 100,9500,9500,0,100.0,PASS
+non_conformities,Valid NC severity,187,187,0,100.0,PASS
+non_conformities,Valid NC status,187,187,0,100.0,PASS
+non_conformities,Non-negative finite cost,187,187,0,100.0,PASS
+capa,Valid CAPA action type,169,169,0,100.0,PASS
+capa,Valid CAPA status,169,169,0,100.0,PASS
+risks,Valid severity score,100,100,0,100.0,PASS
+risks,Valid occurrence score,100,100,0,100.0,PASS
+risks,Valid detection score,100,100,0,100.0,PASS
+risks,Correct RPN calculation,100,100,0,100.0,PASS

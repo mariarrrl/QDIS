@@ -1,0 +1,22 @@
+﻿Metric,Value
+Total CAPA,169.0
+Corrective actions,119.0
+Preventive actions,50.0
+Closed CAPA,106.0
+Pending CAPA,63.0
+Closure rate (%),62.72189349112426
+Overdue pending CAPA,63.0
+Overdue rate among pending (%),100.0
+Deadline-evaluable closed CAPA,106.0
+Closed on time,45.0
+Closed late,61.0
+On-time completion rate (%),42.45283018867924
+Late completion rate (%),57.54716981132076
+High/Critical overdue CAPA,34.0
+Average planned duration (days),23.964497041420117
+Average completion time (days),24.433962264150942
+Median completion time (days),18.0
+Average pending age (days),271.95238095238096
+Average overdue delay (days),245.12698412698413
+Maximum overdue delay (days),316.0
+Average late completion delay (days),12.065573770491802

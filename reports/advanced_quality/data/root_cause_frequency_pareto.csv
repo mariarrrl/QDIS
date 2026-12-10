@@ -1,0 +1,9 @@
+﻿root_cause,Total_NCs,Percentage,Cumulative_Value,Cumulative_Percentage,Priority_Group
+Equipment malfunction,28,14.973262032085561,28,14.973262032085561,Priority
+Maintenance failure,27,14.438502673796792,55,29.41176470588235,Priority
+Environmental conditions,25,13.368983957219251,80,42.780748663101605,Priority
+Human error,24,12.834224598930481,104,55.61497326203209,Priority
+Material issue,24,12.834224598930481,128,68.44919786096257,Priority
+Process variation,23,12.29946524064171,151,80.74866310160428,Priority
+Inadequate procedure,19,10.16042780748663,170,90.9090909090909,Remaining
+Insufficient training,17,9.090909090909092,187,100.0,Remaining

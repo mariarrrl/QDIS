@@ -1,0 +1,25 @@
+﻿Metric,Value
+Total FMEA risks,100.0
+Risks with valid S/O/D scores,100.0
+Risks with invalid S/O/D scores,0.0
+Valid stored RPN values,100.0
+RPN validation failures,0.0
+Low risks,38.0
+Medium risks,33.0
+High risks,19.0
+Critical risks,10.0
+High/Critical risks,29.0
+High-priority risk rate (%),29.0
+High-severity risks (S >= 9),28.0
+High-occurrence risks (O >= 7),0.0
+Poor-detection risks (D >= 7),27.0
+High-severity risks below High RPN,16.0
+Average RPN,82.76
+Median RPN,63.5
+Minimum RPN,12.0
+Maximum RPN,280.0
+RPN standard deviation,64.7072849629215
+Risks with documented mitigation,100.0
+Risks without documented mitigation,0.0
+Mitigation documentation coverage (%),100.0
+High/Critical risks without mitigation,0.0

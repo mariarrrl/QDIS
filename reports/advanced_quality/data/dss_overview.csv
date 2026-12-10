@@ -1,0 +1,14 @@
+﻿Metric,Value
+Total evaluated processes,50.0
+Total recommendations,190.0
+Processes with recommendations,50.0
+Processes without recommendations,0.0
+Recommendation coverage (%),100.0
+Critical recommendations,45.0
+High recommendations,105.0
+Medium recommendations,40.0
+Low recommendations,0.0
+Processes with critical recommendations,28.0
+Activated decision rules,9.0
+Average recommendations per process,3.8
+Recommendations pending human review,190.0

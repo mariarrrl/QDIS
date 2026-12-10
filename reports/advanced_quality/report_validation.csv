@@ -1,0 +1,9 @@
+﻿Validation,Result
+HTML file exists,PASS
+Expected report sections,PASS
+Expected analytical and summary tables,PASS
+Expected chart references,PASS
+Complete analytical CSV links,PASS
+Valid internal navigation,PASS
+No duplicate HTML IDs,PASS
+No broken local file references,PASS

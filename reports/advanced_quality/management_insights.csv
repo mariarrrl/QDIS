@@ -1,0 +1,12 @@
+﻿Insight_ID,Category,Priority,Finding,Management_Recommendation,Priority_Order
+INS-001,Process Prioritization,Critical,28 processes require critical review under the QDIS escalation rules.,Review the supporting evidence and escalation reasons before approving interventions.,1
+INS-002,Decision Support,Critical,"QDIS has generated 160 proposed action packages, including 43 critical packages.","Validate the proposed actions, assign ownership and approve review targets before implementation.",1
+INS-003,Integrated Quality,High,The global IQS is 53.79 out of 100.,Review the weakest quality dimensions and establish a coordinated improvement programme.,2
+INS-004,Statistical Quality,High,Only 3.00% of evaluable KPIs have no implemented SPC instability signals.,Investigate special causes and review the measurement systems and process controls.,2
+INS-005,Non-Conformity Management,High,93 non-conformities remain pending.,"Prioritize unresolved cases according to severity, age and operational consequences.",2
+INS-006,CAPA Management,High,63 CAPA actions are overdue.,"Review ownership, resources, implementation barriers and recovery plans.",2
+INS-007,CAPA Performance,High,The CAPA on-time completion rate is 42.45%.,Investigate deadline performance and establish realistic action schedules.,2
+INS-008,Risk Management,High,45 FMEA risks meet the investigation criteria.,"Review high-severity risks, existing controls and mitigation effectiveness.",2
+INS-009,Economic Performance,High,"Global Logistics has the highest recorded COPQ: EUR 43,054.40.",Use process and root-cause cost Pareto analyses to identify feasible improvement opportunities.,2
+INS-010,Improvement Opportunity,High,Stability provides the largest theoretical IQS improvement opportunity: 19.40 points.,Assess the feasibility and expected benefits of targeted improvements in this dimension.,2
+INS-011,Company Benchmarking,Medium,"Pharma Solutions leads the base IQS ranking with 56.44, while Global Logistics scores 51.38.",Compare individual quality dimensions and review weighting sensitivity before benchmarking.,3

@@ -1,0 +1,22 @@
+﻿Metric,Value
+Total processes,50.0
+Evaluable processes,50.0
+Not evaluable processes,0.0
+Evaluation coverage (%),100.0
+Average PPS,48.538458610389604
+Median PPS,52.270383333333335
+Minimum PPS,18.378083333333333
+Maximum PPS,73.28571428571428
+PPS standard deviation,15.16645809961189
+Numerical Low priority,4.0
+Numerical Medium priority,20.0
+Numerical High priority,26.0
+Numerical Critical priority,0.0
+Processes requiring escalation,28.0
+Escalation rate (%),56.0
+Processes with pending critical NC,7.0
+Processes with critical FMEA risk,8.0
+Processes with maximum FMEA severity,9.0
+Processes with high-priority overdue CAPA,21.0
+Escalated processes below High PPS,4.0
+Escalated processes without evaluable PPS,0.0

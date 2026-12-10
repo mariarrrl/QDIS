@@ -1,0 +1,9 @@
+﻿Table,Total Records,Full Duplicates,PK Duplicates,BK Duplicates,Result
+companies,5,0,0,0,PASS
+departments,25,0,0,0,PASS
+processes,50,0,0,0,PASS
+kpis,100,0,0,0,PASS
+measurements,10000,0,0,0,PASS
+non_conformities,187,0,0,,PASS
+capa,169,0,0,,PASS
+risks,100,0,0,0,PASS

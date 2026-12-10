@@ -1,0 +1,6 @@
+﻿company_id,company_name,industry,Total_KPIs,Total_Measurements,Evaluated_Measurements,OOS_Count,Stable_KPIs,Unstable_KPIs,Stability_Evaluable,Non_Normal_KPIs,Exploratory_KPIs,Conformity_Rate,Stability_Rate,Unstable_KPI_Rate,Stability_Coverage
+1,Pharma Solutions,Pharmaceutical,20,2000,2000,40,0,20,20,16,20,98.0,0.0,100.0,100.0
+2,AutoTech,Automotive,20,2000,2000,33,0,20,20,17,20,98.35000000000001,0.0,100.0,100.0
+3,Global Logistics,Logistics,20,2000,2000,38,1,19,20,16,19,98.1,5.0,95.0,100.0
+4,Food Quality,Food,20,2000,2000,45,1,19,20,16,20,97.75,5.0,95.0,100.0
+5,Digital Solutions,Technology,20,2000,2000,31,1,19,20,17,20,98.45,5.0,95.0,100.0

@@ -1,0 +1,130 @@
+﻿capa_id,nc_id,opened_date,label_available_date,company_name,department_name,process_name,severity,action_type,planned_duration,nc_age_at_opening,opening_month,opening_weekday,target_delay,Task,Model,Actual,Prediction,Estimated_Risk
+9,10,2026-04-03,2026-04-19,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,4,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+10,10,2026-04-03,2026-04-05,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,4,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+11,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+12,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+13,12,2026-04-08,2026-04-14,Pharma Solutions,Quality Assurance,Internal Audits,Low,Corrective,60,1,4,2,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+16,20,2026-04-11,2026-04-27,Pharma Solutions,Production,Manufacturing,High,Corrective,15,2,4,5,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+17,20,2026-04-11,2026-04-20,Pharma Solutions,Production,Manufacturing,High,Preventive,15,2,4,5,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+21,27,2026-04-08,2026-04-24,Pharma Solutions,Production,Batch Processing,High,Corrective,15,3,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+22,27,2026-04-08,2026-04-12,Pharma Solutions,Production,Batch Processing,High,Preventive,15,3,4,2,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+28,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Corrective,7,3,4,5,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+29,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Preventive,7,3,4,5,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+34,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Corrective,7,2,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+35,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Preventive,7,2,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+36,45,2026-04-02,2026-05-03,AutoTech,Production,Welding,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+48,56,2026-04-06,2026-04-11,AutoTech,Logistics,Inventory Management,Critical,Corrective,7,2,4,0,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+49,56,2026-04-06,2026-04-14,AutoTech,Logistics,Inventory Management,Critical,Preventive,7,2,4,0,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+50,57,2026-04-06,2026-06-06,AutoTech,Logistics,Inventory Management,Low,Corrective,60,0,4,0,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+56,66,2026-03-29,2026-04-18,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,2,3,6,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+57,67,2026-03-31,2026-04-11,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,3,3,1,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+70,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Corrective,7,2,3,5,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+71,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Preventive,7,2,3,5,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+72,81,2026-04-01,2026-05-15,Global Logistics,Transport,Delivery Management,Low,Corrective,60,1,4,2,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+81,92,2026-04-03,2026-06-03,Global Logistics,Operations,Order Processing,Low,Corrective,60,3,4,4,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+82,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Corrective,7,0,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+83,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Preventive,7,0,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+88,97,2026-04-09,2026-05-10,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+96,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Corrective,7,1,4,6,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+97,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Preventive,7,1,4,6,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+98,109,2026-04-09,2026-06-09,Global Logistics,Quality,Service Audits,Low,Corrective,60,2,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+113,125,2026-04-05,2026-06-05,Food Quality,Production,Mixing,Low,Corrective,60,3,4,6,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+120,135,2026-03-28,2026-04-23,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,3,5,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+121,136,2026-04-07,2026-06-07,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,4,1,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+122,138,2026-04-10,2026-05-28,Food Quality,Quality Control,Product Testing,Low,Corrective,60,2,4,4,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+126,142,2026-04-07,2026-05-08,Food Quality,Quality Control,Temperature Control,Medium,Corrective,30,3,4,1,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+147,166,2026-04-10,2026-05-06,Digital Solutions,Development,Software Development,Medium,Corrective,30,3,4,4,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+148,167,2026-04-08,2026-06-08,Digital Solutions,Development,Software Development,Low,Corrective,60,0,4,2,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+149,169,2026-04-02,2026-05-03,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,0,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+150,170,2026-04-09,2026-05-10,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,1,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+157,177,2026-04-02,2026-04-11,Digital Solutions,Operations,Service Delivery,Medium,Corrective,30,0,4,3,0,CAPA_Delay,Dummy Baseline,0,1,0.6853932584269663
+163,182,2026-04-02,2026-06-02,Digital Solutions,Operations,Capacity Planning,Low,Corrective,60,1,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+164,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Corrective,7,0,4,4,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+165,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Preventive,7,0,4,4,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+166,184,2026-04-09,2026-05-10,Digital Solutions,Operations,Capacity Planning,Medium,Corrective,30,3,4,3,1,CAPA_Delay,Dummy Baseline,1,1,0.6853932584269663
+9,10,2026-04-03,2026-04-19,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,4,1,CAPA_Delay,Logistic Regression,1,0,0.3439563653733785
+10,10,2026-04-03,2026-04-05,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,4,0,CAPA_Delay,Logistic Regression,0,1,0.698176177747001
+11,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,2,1,CAPA_Delay,Logistic Regression,1,0,0.34356972890571397
+12,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,2,1,CAPA_Delay,Logistic Regression,1,1,0.6978148935668026
+13,12,2026-04-08,2026-04-14,Pharma Solutions,Quality Assurance,Internal Audits,Low,Corrective,60,1,4,2,0,CAPA_Delay,Logistic Regression,0,1,0.50571877177113
+16,20,2026-04-11,2026-04-27,Pharma Solutions,Production,Manufacturing,High,Corrective,15,2,4,5,1,CAPA_Delay,Logistic Regression,1,0,0.09943387536118135
+17,20,2026-04-11,2026-04-20,Pharma Solutions,Production,Manufacturing,High,Preventive,15,2,4,5,0,CAPA_Delay,Logistic Regression,0,0,0.32757132184902266
+21,27,2026-04-08,2026-04-24,Pharma Solutions,Production,Batch Processing,High,Corrective,15,3,4,2,1,CAPA_Delay,Logistic Regression,1,0,0.028018267012530164
+22,27,2026-04-08,2026-04-12,Pharma Solutions,Production,Batch Processing,High,Preventive,15,3,4,2,0,CAPA_Delay,Logistic Regression,0,0,0.11283145501845893
+28,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Corrective,7,3,4,5,1,CAPA_Delay,Logistic Regression,1,0,0.1152617868174489
+29,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Preventive,7,3,4,5,1,CAPA_Delay,Logistic Regression,1,0,0.3649958958870347
+34,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Corrective,7,2,4,2,1,CAPA_Delay,Logistic Regression,1,0,0.18165129115911835
+35,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Preventive,7,2,4,2,1,CAPA_Delay,Logistic Regression,1,0,0.4947853946453586
+36,45,2026-04-02,2026-05-03,AutoTech,Production,Welding,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Logistic Regression,1,0,0.31331631296377227
+48,56,2026-04-06,2026-04-11,AutoTech,Logistics,Inventory Management,Critical,Corrective,7,2,4,0,0,CAPA_Delay,Logistic Regression,0,0,0.31109851067226507
+49,56,2026-04-06,2026-04-14,AutoTech,Logistics,Inventory Management,Critical,Preventive,7,2,4,0,1,CAPA_Delay,Logistic Regression,1,1,0.6658227221536372
+50,57,2026-04-06,2026-06-06,AutoTech,Logistics,Inventory Management,Low,Corrective,60,0,4,0,1,CAPA_Delay,Logistic Regression,1,1,0.7324975246388743
+56,66,2026-03-29,2026-04-18,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,2,3,6,0,CAPA_Delay,Logistic Regression,0,0,0.4993684413395551
+57,67,2026-03-31,2026-04-11,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,3,3,1,0,CAPA_Delay,Logistic Regression,0,0,0.38975910716373136
+70,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Corrective,7,2,3,5,0,CAPA_Delay,Logistic Regression,0,0,0.45610801432301046
+71,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Preventive,7,2,3,5,0,CAPA_Delay,Logistic Regression,0,1,0.7872318081089228
+72,81,2026-04-01,2026-05-15,Global Logistics,Transport,Delivery Management,Low,Corrective,60,1,4,2,0,CAPA_Delay,Logistic Regression,0,1,0.7231231071068144
+81,92,2026-04-03,2026-06-03,Global Logistics,Operations,Order Processing,Low,Corrective,60,3,4,4,1,CAPA_Delay,Logistic Regression,1,1,0.6037484634354607
+82,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Corrective,7,0,4,3,1,CAPA_Delay,Logistic Regression,1,1,0.6954028961126874
+83,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Preventive,7,0,4,3,1,CAPA_Delay,Logistic Regression,1,1,0.9096888713406502
+88,97,2026-04-09,2026-05-10,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Logistic Regression,1,0,0.4977481312808385
+96,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Corrective,7,1,4,6,1,CAPA_Delay,Logistic Regression,1,0,0.3370722355616448
+97,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Preventive,7,1,4,6,1,CAPA_Delay,Logistic Regression,1,1,0.6916771218935936
+98,109,2026-04-09,2026-06-09,Global Logistics,Quality,Service Audits,Low,Corrective,60,2,4,3,1,CAPA_Delay,Logistic Regression,1,0,0.4498784915555134
+113,125,2026-04-05,2026-06-05,Food Quality,Production,Mixing,Low,Corrective,60,3,4,6,1,CAPA_Delay,Logistic Regression,1,0,0.33283100646461405
+120,135,2026-03-28,2026-04-23,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,3,5,0,CAPA_Delay,Logistic Regression,0,1,0.527390006141923
+121,136,2026-04-07,2026-06-07,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,4,1,1,CAPA_Delay,Logistic Regression,1,0,0.47104107800354933
+122,138,2026-04-10,2026-05-28,Food Quality,Quality Control,Product Testing,Low,Corrective,60,2,4,4,0,CAPA_Delay,Logistic Regression,0,1,0.5385251747546143
+126,142,2026-04-07,2026-05-08,Food Quality,Quality Control,Temperature Control,Medium,Corrective,30,3,4,1,1,CAPA_Delay,Logistic Regression,1,0,0.4396733596547123
+147,166,2026-04-10,2026-05-06,Digital Solutions,Development,Software Development,Medium,Corrective,30,3,4,4,0,CAPA_Delay,Logistic Regression,0,0,0.3103385654644341
+148,167,2026-04-08,2026-06-08,Digital Solutions,Development,Software Development,Low,Corrective,60,0,4,2,1,CAPA_Delay,Logistic Regression,1,1,0.6734653946447828
+149,169,2026-04-02,2026-05-03,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,0,4,3,1,CAPA_Delay,Logistic Regression,1,1,0.7753149063044202
+150,170,2026-04-09,2026-05-10,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,1,4,3,1,CAPA_Delay,Logistic Regression,1,1,0.6893442696816662
+157,177,2026-04-02,2026-04-11,Digital Solutions,Operations,Service Delivery,Medium,Corrective,30,0,4,3,0,CAPA_Delay,Logistic Regression,0,1,0.733264547448991
+163,182,2026-04-02,2026-06-02,Digital Solutions,Operations,Capacity Planning,Low,Corrective,60,1,4,3,1,CAPA_Delay,Logistic Regression,1,1,0.6428327493364422
+164,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Corrective,7,0,4,4,1,CAPA_Delay,Logistic Regression,1,1,0.527661578331088
+165,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Preventive,7,0,4,4,1,CAPA_Delay,Logistic Regression,1,1,0.8313324139602742
+166,184,2026-04-09,2026-05-10,Digital Solutions,Operations,Capacity Planning,Medium,Corrective,30,3,4,3,1,CAPA_Delay,Logistic Regression,1,0,0.3787264854711397
+9,10,2026-04-03,2026-04-19,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,4,1,CAPA_Delay,Random Forest,1,1,0.5189908933408505
+10,10,2026-04-03,2026-04-05,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,4,0,CAPA_Delay,Random Forest,0,1,0.6370644107403902
+11,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,2,1,CAPA_Delay,Random Forest,1,1,0.5050869770587767
+12,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,2,1,CAPA_Delay,Random Forest,1,1,0.6295525368969072
+13,12,2026-04-08,2026-04-14,Pharma Solutions,Quality Assurance,Internal Audits,Low,Corrective,60,1,4,2,0,CAPA_Delay,Random Forest,0,0,0.46953442106312165
+16,20,2026-04-11,2026-04-27,Pharma Solutions,Production,Manufacturing,High,Corrective,15,2,4,5,1,CAPA_Delay,Random Forest,1,0,0.4040518371434358
+17,20,2026-04-11,2026-04-20,Pharma Solutions,Production,Manufacturing,High,Preventive,15,2,4,5,0,CAPA_Delay,Random Forest,0,1,0.5312638335576164
+21,27,2026-04-08,2026-04-24,Pharma Solutions,Production,Batch Processing,High,Corrective,15,3,4,2,1,CAPA_Delay,Random Forest,1,0,0.3831583328096296
+22,27,2026-04-08,2026-04-12,Pharma Solutions,Production,Batch Processing,High,Preventive,15,3,4,2,0,CAPA_Delay,Random Forest,0,1,0.5161610625375411
+28,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Corrective,7,3,4,5,1,CAPA_Delay,Random Forest,1,0,0.44070264617118626
+29,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Preventive,7,3,4,5,1,CAPA_Delay,Random Forest,1,1,0.5592447283161726
+34,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Corrective,7,2,4,2,1,CAPA_Delay,Random Forest,1,0,0.3956015694669999
+35,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Preventive,7,2,4,2,1,CAPA_Delay,Random Forest,1,1,0.5222197870578582
+36,45,2026-04-02,2026-05-03,AutoTech,Production,Welding,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Random Forest,1,0,0.4133338950111594
+48,56,2026-04-06,2026-04-11,AutoTech,Logistics,Inventory Management,Critical,Corrective,7,2,4,0,0,CAPA_Delay,Random Forest,0,0,0.40044674304245964
+49,56,2026-04-06,2026-04-14,AutoTech,Logistics,Inventory Management,Critical,Preventive,7,2,4,0,1,CAPA_Delay,Random Forest,1,1,0.5233406556744036
+50,57,2026-04-06,2026-06-06,AutoTech,Logistics,Inventory Management,Low,Corrective,60,0,4,0,1,CAPA_Delay,Random Forest,1,0,0.4658665945176241
+56,66,2026-03-29,2026-04-18,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,2,3,6,0,CAPA_Delay,Random Forest,0,0,0.46281124967251375
+57,67,2026-03-31,2026-04-11,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,3,3,1,0,CAPA_Delay,Random Forest,0,0,0.4409998602640518
+70,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Corrective,7,2,3,5,0,CAPA_Delay,Random Forest,0,0,0.4439436281371285
+71,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Preventive,7,2,3,5,0,CAPA_Delay,Random Forest,0,1,0.5526343656061417
+72,81,2026-04-01,2026-05-15,Global Logistics,Transport,Delivery Management,Low,Corrective,60,1,4,2,0,CAPA_Delay,Random Forest,0,0,0.46236164999765095
+81,92,2026-04-03,2026-06-03,Global Logistics,Operations,Order Processing,Low,Corrective,60,3,4,4,1,CAPA_Delay,Random Forest,1,0,0.4599223311576005
+82,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Corrective,7,0,4,3,1,CAPA_Delay,Random Forest,1,1,0.516957085830461
+83,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Preventive,7,0,4,3,1,CAPA_Delay,Random Forest,1,1,0.6163818893269918
+88,97,2026-04-09,2026-05-10,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,2,4,3,1,CAPA_Delay,Random Forest,1,0,0.4796893616032415
+96,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Corrective,7,1,4,6,1,CAPA_Delay,Random Forest,1,0,0.47346688842452084
+97,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Preventive,7,1,4,6,1,CAPA_Delay,Random Forest,1,1,0.5757522724967058
+98,109,2026-04-09,2026-06-09,Global Logistics,Quality,Service Audits,Low,Corrective,60,2,4,3,1,CAPA_Delay,Random Forest,1,0,0.4450024019969758
+113,125,2026-04-05,2026-06-05,Food Quality,Production,Mixing,Low,Corrective,60,3,4,6,1,CAPA_Delay,Random Forest,1,0,0.40499629413415256
+120,135,2026-03-28,2026-04-23,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,3,5,0,CAPA_Delay,Random Forest,0,0,0.4365489446824813
+121,136,2026-04-07,2026-06-07,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,4,1,1,CAPA_Delay,Random Forest,1,0,0.42786880072659417
+122,138,2026-04-10,2026-05-28,Food Quality,Quality Control,Product Testing,Low,Corrective,60,2,4,4,0,CAPA_Delay,Random Forest,0,0,0.44549582235648333
+126,142,2026-04-07,2026-05-08,Food Quality,Quality Control,Temperature Control,Medium,Corrective,30,3,4,1,1,CAPA_Delay,Random Forest,1,0,0.45264749996117504
+147,166,2026-04-10,2026-05-06,Digital Solutions,Development,Software Development,Medium,Corrective,30,3,4,4,0,CAPA_Delay,Random Forest,0,0,0.4927451094327364
+148,167,2026-04-08,2026-06-08,Digital Solutions,Development,Software Development,Low,Corrective,60,0,4,2,1,CAPA_Delay,Random Forest,1,1,0.5087698695068008
+149,169,2026-04-02,2026-05-03,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,0,4,3,1,CAPA_Delay,Random Forest,1,1,0.5223336030086335
+150,170,2026-04-09,2026-05-10,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,1,4,3,1,CAPA_Delay,Random Forest,1,0,0.49507493852389284
+157,177,2026-04-02,2026-04-11,Digital Solutions,Operations,Service Delivery,Medium,Corrective,30,0,4,3,0,CAPA_Delay,Random Forest,0,1,0.5348935307381534
+163,182,2026-04-02,2026-06-02,Digital Solutions,Operations,Capacity Planning,Low,Corrective,60,1,4,3,1,CAPA_Delay,Random Forest,1,0,0.487554935770949
+164,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Corrective,7,0,4,4,1,CAPA_Delay,Random Forest,1,1,0.5332949958283462
+165,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Preventive,7,0,4,4,1,CAPA_Delay,Random Forest,1,1,0.6432881875239067
+166,184,2026-04-09,2026-05-10,Digital Solutions,Operations,Capacity Planning,Medium,Corrective,30,3,4,3,1,CAPA_Delay,Random Forest,1,0,0.48437304960084515

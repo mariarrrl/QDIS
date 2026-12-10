@@ -1,0 +1,19 @@
+{
+    "project": "QDIS",
+    "dataset_type": "Synthetic",
+    "generated_at": "2026-12-10T09:26:10.523247",
+    "evaluation": "Chronological holdout",
+    "classification_models": 6,
+    "anomaly_models": 1,
+    "total_models": 7,
+    "classification_threshold": 0.5,
+    "isolation_forest_contamination": 0.03,
+    "limitations": [
+        "Synthetic demonstration data",
+        "No external industrial validation",
+        "Predicted scores are not calibrated risks",
+        "Holdout results must not be used for tuning",
+        "Feature importance is not causal evidence",
+        "Anomalies are not confirmed defects"
+    ]
+}

@@ -1,0 +1,19 @@
+﻿Metric,Value
+Total recorded COPQ (EUR),150681.0
+Total non-conformities,187.0
+Total measurements,10000.0
+Average cost per NC (EUR),805.7807486631016
+Median cost per NC (EUR),237.22
+Minimum cost per NC (EUR),22.22
+Maximum cost per NC (EUR),8106.01
+Cost standard deviation (EUR),1507.463467198151
+COPQ per measurement (EUR),15.0681
+COPQ per 1000 measurements (EUR),15068.1
+Recorded cost of closed NCs (EUR),78303.87999999999
+Recorded cost of pending NCs (EUR),72377.11999999998
+Pending cost share (%),48.033341960831144
+Critical NC cost (EUR),77639.17
+Critical cost share (%),51.52552080222457
+High/Critical NC cost (EUR),125218.37999999999
+High/Critical cost share (%),83.10163856093335
+High/Critical pending NC cost (EUR),60365.67

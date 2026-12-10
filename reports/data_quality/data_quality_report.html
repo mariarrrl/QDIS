@@ -1,0 +1,1702 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>QDIS - Data Quality Report</title>
+
+<style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f1f5f9;
+        color: #1e293b;
+        margin: 0;
+    }
+
+    header {
+        background: #10243a;
+        color: white;
+        padding: 35px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    header p {
+        color: #cbd5e1;
+    }
+
+    main {
+        max-width: 1500px;
+        margin: auto;
+        padding: 30px;
+    }
+
+    section {
+        background: white;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
+    }
+
+    h2 {
+        color: #10243a;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 12px;
+    }
+
+    .metrics {
+        display: grid;
+        grid-template-columns:
+            repeat(auto-fit, minmax(180px, 1fr));
+        gap: 15px;
+    }
+
+    .metric {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 20px;
+    }
+
+    .metric-value {
+        font-size: 34px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    .score {
+        color: #176b49;
+    }
+
+    .warning {
+        color: #b45309;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+    .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+    }
+
+    .data-table th {
+        background: #183b56;
+        color: white;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .data-table td {
+        padding: 10px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .data-table tr:nth-child(even) {
+        background: #f8fafc;
+    }
+
+    li {
+        margin-bottom: 12px;
+        line-height: 1.6;
+    }
+
+    .notice {
+        padding: 15px;
+        background: #fff7ed;
+        border-left: 4px solid #d97706;
+        margin-top: 20px;
+        line-height: 1.6;
+    }
+
+    footer {
+        text-align: center;
+        color: #64748b;
+        padding: 25px;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>QDIS</h1>
+
+    <h2 style="color:white;border:0">
+        Quality & Data Intelligence System
+    </h2>
+
+    <p>Automatic Data Quality Report</p>
+
+    <p>Generated: 27/11/2026 09:26:09</p>
+
+</header>
+
+<main>
+
+<section>
+
+    <h2>Executive Summary</h2>
+
+    <div class="metrics">
+
+        <div class="metric">
+
+            Overall Data Quality Score
+
+            <div class="metric-value score">
+                98.21/100
+            </div>
+
+            Excellent
+
+        </div>
+
+        <div class="metric">
+
+            Total Tables
+
+            <div class="metric-value">
+                8
+            </div>
+
+        </div>
+
+        <div class="metric">
+
+            Total Records
+
+            <div class="metric-value">
+                10,636
+            </div>
+
+        </div>
+
+        <div class="metric">
+
+            Unexpected Missing Values
+
+            <div class="metric-value">
+                0
+            </div>
+
+        </div>
+
+        <div class="metric">
+
+            Business Rules Requiring Review
+
+            <div class="metric-value warning">
+                2
+            </div>
+
+        </div>
+
+        <div class="metric">
+
+            Business Rule Violations
+
+            <div class="metric-value warning">
+                48
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="notice">
+
+        The Data Quality Score reflects compliance
+        with the implemented validation rules.
+
+        A high score does not eliminate the need
+        to investigate individual violations.
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Recommendations</h2>
+
+    <ul>
+
+        <li>Investigate: Closed NC with pending corrective actions (22 violations, status: REVIEW).</li><li>Investigate: NC closed before corrective action (26 violations, status: REVIEW).</li>
+
+    </ul>
+
+</section>
+
+
+
+        <section>
+
+            <h2>Database Overview</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Rows</th>
+      <th>Columns</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>companies</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>departments</td>
+      <td>25</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>50</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>100</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>10000</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>187</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>169</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>100</td>
+      <td>8</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Data Profiling</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Column</th>
+      <th>Data Type</th>
+      <th>Total Values</th>
+      <th>Non-null Values</th>
+      <th>Missing Values</th>
+      <th>Missing %</th>
+      <th>Unique Values</th>
+      <th>Completeness %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>companies</td>
+      <td>company_id</td>
+      <td>int64</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>companies</td>
+      <td>company_name</td>
+      <td>str</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>companies</td>
+      <td>industry</td>
+      <td>str</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>companies</td>
+      <td>country</td>
+      <td>str</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>4</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>companies</td>
+      <td>created_at</td>
+      <td>str</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>departments</td>
+      <td>department_id</td>
+      <td>int64</td>
+      <td>25</td>
+      <td>25</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>25</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>departments</td>
+      <td>company_id</td>
+      <td>int64</td>
+      <td>25</td>
+      <td>25</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>departments</td>
+      <td>department_name</td>
+      <td>str</td>
+      <td>25</td>
+      <td>25</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>17</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>process_id</td>
+      <td>int64</td>
+      <td>50</td>
+      <td>50</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>50</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>department_id</td>
+      <td>int64</td>
+      <td>50</td>
+      <td>50</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>25</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>process_name</td>
+      <td>str</td>
+      <td>50</td>
+      <td>50</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>50</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>description</td>
+      <td>object</td>
+      <td>50</td>
+      <td>0</td>
+      <td>50</td>
+      <td>100.00</td>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>kpi_id</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>100</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>process_id</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>50</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>kpi_name</td>
+      <td>str</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>21</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>unit</td>
+      <td>str</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>target_value</td>
+      <td>float64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>10</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>lower_spec_limit</td>
+      <td>float64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>7</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>upper_spec_limit</td>
+      <td>float64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>8</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>direction</td>
+      <td>str</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>measurement_id</td>
+      <td>int64</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>10000</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>kpi_id</td>
+      <td>int64</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>100</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>measurement_date</td>
+      <td>str</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>100</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>measured_value</td>
+      <td>float64</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1994</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>notes</td>
+      <td>object</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>10000</td>
+      <td>100.00</td>
+      <td>0</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>nc_id</td>
+      <td>int64</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>187</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>process_id</td>
+      <td>int64</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>48</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>detected_date</td>
+      <td>str</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>88</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>description</td>
+      <td>str</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>187</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>root_cause</td>
+      <td>str</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>8</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>severity</td>
+      <td>str</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>4</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>status</td>
+      <td>str</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>closed_date</td>
+      <td>str</td>
+      <td>187</td>
+      <td>94</td>
+      <td>93</td>
+      <td>49.73</td>
+      <td>67</td>
+      <td>50.27</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>cost</td>
+      <td>float64</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>186</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>capa_id</td>
+      <td>int64</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>169</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>nc_id</td>
+      <td>int64</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>119</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>action_type</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>description</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>16</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>responsible</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>opened_date</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>68</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>due_date</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>75</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>closed_date</td>
+      <td>str</td>
+      <td>169</td>
+      <td>106</td>
+      <td>63</td>
+      <td>37.28</td>
+      <td>73</td>
+      <td>62.72</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>status</td>
+      <td>str</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>risk_id</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>100</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>process_id</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>50</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>description</td>
+      <td>str</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>100</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>severity</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>8</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>occurrence</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>detection</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>7</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>rpn</td>
+      <td>int64</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>42</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>mitigation_action</td>
+      <td>str</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>100.00</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Missing Values Analysis</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Column</th>
+      <th>Field Type</th>
+      <th>Total Missing</th>
+      <th>Expected Missing</th>
+      <th>Unexpected Missing</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>processes</td>
+      <td>description</td>
+      <td>Optional</td>
+      <td>50</td>
+      <td>50</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>notes</td>
+      <td>Optional</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>closed_date</td>
+      <td>Conditional</td>
+      <td>93</td>
+      <td>93</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>closed_date</td>
+      <td>Conditional</td>
+      <td>63</td>
+      <td>63</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Duplicate Detection</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Total Records</th>
+      <th>Full Duplicates</th>
+      <th>PK Duplicates</th>
+      <th>BK Duplicates</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>companies</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>departments</td>
+      <td>25</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>50</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0</td>
+      <td>&lt;NA&gt;</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0</td>
+      <td>&lt;NA&gt;</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Referential Integrity</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Child Table</th>
+      <th>Foreign Key</th>
+      <th>Parent Table</th>
+      <th>Total Records</th>
+      <th>Valid Records</th>
+      <th>Missing FK</th>
+      <th>Orphan Records</th>
+      <th>Integrity %</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>departments</td>
+      <td>company_id</td>
+      <td>companies</td>
+      <td>25</td>
+      <td>25</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>processes</td>
+      <td>department_id</td>
+      <td>departments</td>
+      <td>50</td>
+      <td>50</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>process_id</td>
+      <td>processes</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>kpi_id</td>
+      <td>kpis</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>process_id</td>
+      <td>processes</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>nc_id</td>
+      <td>non_conformities</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>process_id</td>
+      <td>processes</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Domain Validation</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Rule</th>
+      <th>Checked</th>
+      <th>Valid</th>
+      <th>Invalid</th>
+      <th>Validity %</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kpis</td>
+      <td>Valid KPI direction</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>Coherent specification limits</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>Required specification limits</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>kpis</td>
+      <td>Target within specification limits</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>Finite numerical measurements</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>Percentage between 0 and 100</td>
+      <td>9500</td>
+      <td>9500</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Valid NC severity</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Valid NC status</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Non-negative finite cost</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Valid CAPA action type</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Valid CAPA status</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>Valid severity score</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>Valid occurrence score</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>Valid detection score</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>risks</td>
+      <td>Correct RPN calculation</td>
+      <td>100</td>
+      <td>100</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Date Validation</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Table</th>
+      <th>Rule</th>
+      <th>Checked</th>
+      <th>Valid</th>
+      <th>Invalid</th>
+      <th>Validity %</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>measurements</td>
+      <td>Valid measurement_date format</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Valid detected_date format</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Valid closed_date format</td>
+      <td>94</td>
+      <td>94</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Valid opened_date format</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Valid due_date format</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Valid closed_date format</td>
+      <td>106</td>
+      <td>106</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>measurements</td>
+      <td>No future measurements</td>
+      <td>10000</td>
+      <td>10000</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>No future NC detection</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Closure after detection</td>
+      <td>94</td>
+      <td>94</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>No future NC closure</td>
+      <td>94</td>
+      <td>94</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>non_conformities</td>
+      <td>Consistent NC closure status</td>
+      <td>187</td>
+      <td>187</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>No future CAPA opening</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Due date after opening</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Closure after opening</td>
+      <td>106</td>
+      <td>106</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>No future CAPA closure</td>
+      <td>106</td>
+      <td>106</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>capa</td>
+      <td>Consistent CAPA closure status</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.0</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Business Consistency</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Rule</th>
+      <th>Checked</th>
+      <th>Valid</th>
+      <th>Violations</th>
+      <th>Compliance %</th>
+      <th>Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Closed NC with pending corrective actions</td>
+      <td>94</td>
+      <td>72</td>
+      <td>22</td>
+      <td>76.60</td>
+      <td>REVIEW</td>
+    </tr>
+    <tr>
+      <td>Critical NC requires corrective action</td>
+      <td>15</td>
+      <td>15</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>High NC requires corrective action</td>
+      <td>35</td>
+      <td>35</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>CAPA opening before NC detection</td>
+      <td>169</td>
+      <td>169</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>NC closed before corrective action</td>
+      <td>39</td>
+      <td>13</td>
+      <td>26</td>
+      <td>33.33</td>
+      <td>REVIEW</td>
+    </tr>
+    <tr>
+      <td>Critical NC requires preventive action</td>
+      <td>15</td>
+      <td>15</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>High NC requires preventive action</td>
+      <td>35</td>
+      <td>35</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>PASS</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+        <section>
+
+            <h2>Data Quality Score</h2>
+
+            <div class="table-container">
+
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Dimension</th>
+      <th>Score</th>
+      <th>Weight</th>
+      <th>Weighted Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Completeness</td>
+      <td>100.0000</td>
+      <td>0.20</td>
+      <td>20.000</td>
+    </tr>
+    <tr>
+      <td>Uniqueness</td>
+      <td>100.0000</td>
+      <td>0.15</td>
+      <td>15.000</td>
+    </tr>
+    <tr>
+      <td>Referential Integrity</td>
+      <td>100.0000</td>
+      <td>0.20</td>
+      <td>20.000</td>
+    </tr>
+    <tr>
+      <td>Domain Validity</td>
+      <td>100.0000</td>
+      <td>0.20</td>
+      <td>20.000</td>
+    </tr>
+    <tr>
+      <td>Temporal Validity</td>
+      <td>100.0000</td>
+      <td>0.10</td>
+      <td>10.000</td>
+    </tr>
+    <tr>
+      <td>Business Consistency</td>
+      <td>88.0597</td>
+      <td>0.15</td>
+      <td>13.209</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+
+        </section>
+
+        
+
+<section>
+
+    <h2>Methodological Limitations</h2>
+
+    <p>
+        This report evaluates the implemented
+        data quality rules on the available dataset.
+    </p>
+
+    <p>
+        The current QDIS dataset is synthetic.
+        Results do not represent the performance
+        of real companies.
+    </p>
+
+    <p>
+        The temporal validation reference date
+        is 25 November 2026.
+    </p>
+
+    <p>
+        Business rule violations may refer to
+        overlapping records and are not necessarily
+        unique defective records.
+    </p>
+
+    <p>
+        Accuracy against external sources and
+        independent data freshness assessments
+        are not included in the current score.
+    </p>
+
+    <p>
+        Score weights and classification thresholds
+        are internal QDIS methodological choices.
+    </p>
+
+</section>
+
+</main>
+
+<footer>
+
+    QDIS - Quality & Data Intelligence System |
+    Data Quality Report | Version 1.0
+
+</footer>
+
+</body>
+
+</html>
+

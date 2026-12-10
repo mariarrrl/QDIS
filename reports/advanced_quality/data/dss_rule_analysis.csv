@@ -1,0 +1,11 @@
+﻿Rule_ID,Rule_Description,Priority,Activations,Affected_Processes,Affected_Companies,Activation_Rate,Rule_Status
+DSS-001,Pending critical NC,Critical,7,7,3,14.0,Activated
+DSS-002,High-priority overdue CAPA,Critical,21,21,5,42.0,Activated
+DSS-003,Critical FMEA risk,Critical,8,8,5,16.0,Activated
+DSS-004,Maximum FMEA severity,Critical,9,9,5,18.0,Activated
+DSS-005,Statistical instability,High,50,50,5,100.0,Activated
+DSS-006,Elevated OOS rate,High,14,14,5,28.0,Activated
+DSS-007,Pending NC backlog,Medium,40,40,5,80.0,Activated
+DSS-008,Overdue CAPA backlog,High,32,32,5,64.0,Activated
+DSS-009,Elevated normalized COPQ,High,9,9,4,18.0,Activated
+DSS-010,Incomplete evaluation,High,0,0,0,0.0,Not Activated

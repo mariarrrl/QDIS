@@ -1,0 +1,15 @@
+﻿Metric,Value
+Total non-conformities,187.0
+Closed non-conformities,94.0
+Pending non-conformities,93.0
+Closure rate (%),50.26737967914438
+Critical non-conformities,15.0
+High non-conformities,35.0
+High/Critical pending NCs,26.0
+Average resolution time (days),14.946808510638299
+Median resolution time (days),15.5
+Average pending age (days),267.60215053763443
+Oldest pending NC (days),328.0
+Total COPQ (EUR),150681.0
+Average cost per NC (EUR),805.7807486631016
+Recorded cost of pending NCs (EUR),72377.11999999998

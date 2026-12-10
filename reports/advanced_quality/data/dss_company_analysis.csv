@@ -1,0 +1,6 @@
+﻿company_id,company_name,industry,Total_Processes,Average_PPS,Maximum_PPS,Total_Recommendations,Affected_Processes,Critical_Recommendations,High_Recommendations,Medium_Recommendations,Low_Recommendations,Activated_Rules,Critical_Processes,Recommendations_per_Process,Critical_Process_Rate,Recommendation_Coverage
+3,Global Logistics,Logistics,10,52.11177238095238,69.9,45,10,12,24,9,0,9,8,4.5,80.0,100.0
+4,Food Quality,Food,10,50.807095000000004,71.35861666666666,38,10,10,20,8,0,7,7,3.8,70.0,100.0
+2,AutoTech,Automotive,10,48.34250090909091,72.15625,36,10,9,20,7,0,9,5,3.6,50.0,100.0
+1,Pharma Solutions,Pharmaceutical,10,45.36721476190476,64.3125,34,10,6,20,8,0,8,5,3.4,50.0,100.0
+5,Digital Solutions,Technology,10,46.06371,73.28571428571428,37,10,8,21,8,0,9,3,3.7,30.0,100.0

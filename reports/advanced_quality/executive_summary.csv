@@ -1,0 +1,29 @@
+﻿Metric,Value,Unit
+Companies,5.0,count
+Processes,50.0,count
+KPIs,100.0,count
+Measurements,10000.0,count
+Evaluated measurements,10000.0,count
+Out-of-specification measurements,187.0,count
+Conformity rate,98.13,%
+Statistical stability rate,3.0,%
+Total non-conformities,187.0,count
+Closed non-conformities,94.0,count
+Pending non-conformities,93.0,count
+NC closure rate,50.26737967914438,%
+Total CAPA,169.0,count
+Overdue CAPA,63.0,count
+CAPA closure rate,62.72189349112426,%
+CAPA on-time rate,42.45283018867924,%
+Total FMEA risks,100.0,count
+Risks requiring investigation,45.0,count
+Total recorded COPQ,150681.00000000003,EUR
+COPQ per 1000 measurements,15068.100000000004,EUR
+Global IQS,53.78801122785692,score
+Average PPS,48.538458610389604,score
+Processes requiring critical review,28.0,count
+Total recommendations,190.0,count
+Critical recommendations,45.0,count
+Integrated action packages,160.0,count
+Critical action packages,43.0,count
+Action consolidation rate,15.78947368421052,%

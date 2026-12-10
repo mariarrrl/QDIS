@@ -1,0 +1,10 @@
+﻿Metric,Value
+Total non-conformities,187.0
+NCs with at least one CAPA,119.0
+NCs without CAPA,68.0
+CAPA coverage rate (%),63.63636363636363
+NCs with corrective CAPA,119.0
+Pending corrective CAPA linked to closed NC,22.0
+Closed corrective CAPA completed after NC closure,26.0
+High/Critical NC without corrective CAPA,0.0
+Unique NCs requiring review,48.0

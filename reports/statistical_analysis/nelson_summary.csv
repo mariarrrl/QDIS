@@ -1,0 +1,9 @@
+"Rule","Description","Affected_KPIs","Flagged_Points","Affected_KPI_Rate"
+"Nelson Rule 1","Beyond control limits",85,181,85
+"Nelson Rule 2","Same side of center line",37,836,37
+"Nelson Rule 3","Increasing or decreasing trend",16,125,16
+"Nelson Rule 4","Alternating pattern",13,207,13
+"Nelson Rule 5","Two of three beyond 2 sigma",39,127,39
+"Nelson Rule 6","Four of five beyond 1 sigma",42,497,42
+"Nelson Rule 7","Fifteen points within 1 sigma",10,191,10
+"Nelson Rule 8","Eight points outside 1 sigma",1,8,1

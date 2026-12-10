@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>QDIS - Statistical Quality Report</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+}
+
+header {
+    background: #10243a;
+    color: white;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    max-width: 1500px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #10243a;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.metric {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.metric-label {
+    color: #475569;
+    font-size: 14px;
+}
+
+.metric-value {
+    color: #10243a;
+    font-weight: bold;
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.data-table th {
+    background: #183b56;
+    color: white;
+    text-align: left;
+    padding: 12px;
+}
+
+.data-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.data-table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.chart {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.notice {
+    background: #fff7ed;
+    border-left: 4px solid #d97706;
+    padding: 15px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    padding: 25px;
+}
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>QDIS</h1>
+
+<h2 style="color:white;border:0">
+Quality &amp; Data Intelligence System
+</h2>
+
+<p>Statistical Quality Engineering Report</p>
+
+<p>Generated: 30/11/2026 11:08:13</p>
+
+</header>
+
+<main>
+
+<section>
+
+<h2>Executive Summary</h2>
+
+<div class="metrics"><div class="metric"><div class="metric-label">Successfully analyzed KPIs</div><div class="metric-value">100</div></div>
+<div class="metric"><div class="metric-label">Total measurements</div><div class="metric-value">10,000</div></div>
+<div class="metric"><div class="metric-label">Observed conformity (%)</div><div class="metric-value">98.13</div></div>
+<div class="metric"><div class="metric-label">OOS measurements</div><div class="metric-value">187</div></div>
+<div class="metric"><div class="metric-label">KPIs with instability signals</div><div class="metric-value">97</div></div>
+<div class="metric"><div class="metric-label">Normality rejected</div><div class="metric-value">82</div></div>
+<div class="metric"><div class="metric-label">Nelson flagged measurements</div><div class="metric-value">1,726</div></div>
+<div class="metric"><div class="metric-label">Failed analyses</div><div class="metric-value">0</div></div></div>
+
+<div class="notice">
+
+Statistical signals require investigation.
+
+Classical capability indices must not be interpreted
+without considering statistical stability,
+distributional assumptions and specification design.
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Management Recommendations</h2>
+
+<ul><li>Investigate statistical instability signals across 97 KPIs. Review process changes, measurement systems and potential special causes.</li>
+<li>Review distributional assumptions for 82 KPIs. Consider non-normal or alternative statistical methods where appropriate.</li>
+<li>Classical capability results for 99 KPIs require cautious interpretation. Do not use these indices as definitive evidence of process capability.</li>
+<li>Review specification compliance at Food Quality, which has the lowest observed conformity rate (97.75%).</li>
+<li>Prioritize KPI 85 - Software Development (Digital Solutions), with an observed OOS rate of 7%, according to the current ranking.</li></ul>
+
+</section>
+
+<section>
+
+<h2>Global Statistical Overview</h2><div class="table-container"><table class="data-table"><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td>Successfully analyzed KPIs</td><td>100.00</td></tr>
+<tr><td>Failed analyses</td><td>0.00</td></tr>
+<tr><td>Total measurements</td><td>10000.00</td></tr>
+<tr><td>KPIs with instability signals</td><td>97.00</td></tr>
+<tr><td>KPIs without implemented SPC signals</td><td>3.00</td></tr>
+<tr><td>Normality rejected</td><td>82.00</td></tr>
+<tr><td>Normality not rejected</td><td>18.00</td></tr>
+<tr><td>Cpk threshold met</td><td>0.00</td></tr>
+<tr><td>Ppk threshold met</td><td>0.00</td></tr>
+<tr><td>Exploratory interpretation</td><td>99.00</td></tr>
+<tr><td>Conditional capability assessment</td><td>1.00</td></tr>
+<tr><td>Specification-evaluated measurements</td><td>10000.00</td></tr>
+<tr><td>Total OOS measurements</td><td>187.00</td></tr>
+<tr><td>Observed conformity (%)</td><td>98.13</td></tr>
+<tr><td>Individual OOC measurements</td><td>181.00</td></tr>
+<tr><td>Moving Range OOC signals</td><td>259.00</td></tr>
+<tr><td>Nelson flagged measurements</td><td>1726.00</td></tr></tbody></table></div></section>
+
+<section>
+
+<h2>Company Statistical Performance</h2><div class="table-container"><table class="data-table"><thead><tr><th>Company</th><th>Industry</th><th>Total_KPIs</th><th>Measurements</th><th>Unstable_KPIs</th><th>Non_Normal_KPIs</th><th>Cpk_Threshold_Met</th><th>Ppk_Threshold_Met</th><th>Evaluated_Measurements</th><th>OOS_Count</th><th>Individual_OOC</th><th>MR_OOC</th><th>Nelson_Flagged</th><th>Exploratory_KPIs</th><th>Unstable_KPI_Rate</th><th>Non_Normal_Rate</th><th>Conformity</th></tr></thead><tbody><tr><td>Food Quality</td><td>Food</td><td>20</td><td>2000</td><td>19</td><td>16</td><td>0</td><td>0</td><td>2000</td><td>45</td><td>35</td><td>54</td><td>372</td><td>20</td><td>95</td><td>80</td><td>97.75</td></tr>
+<tr><td>Pharma Solutions</td><td>Pharmaceutical</td><td>20</td><td>2000</td><td>20</td><td>16</td><td>0</td><td>0</td><td>2000</td><td>40</td><td>39</td><td>49</td><td>297</td><td>20</td><td>100</td><td>80</td><td>98.00</td></tr>
+<tr><td>Global Logistics</td><td>Logistics</td><td>20</td><td>2000</td><td>19</td><td>16</td><td>0</td><td>0</td><td>2000</td><td>38</td><td>39</td><td>57</td><td>387</td><td>19</td><td>95</td><td>80</td><td>98.10</td></tr>
+<tr><td>AutoTech</td><td>Automotive</td><td>20</td><td>2000</td><td>20</td><td>17</td><td>0</td><td>0</td><td>2000</td><td>33</td><td>36</td><td>54</td><td>379</td><td>20</td><td>100</td><td>85</td><td>98.35</td></tr>
+<tr><td>Digital Solutions</td><td>Technology</td><td>20</td><td>2000</td><td>19</td><td>17</td><td>0</td><td>0</td><td>2000</td><td>31</td><td>32</td><td>45</td><td>291</td><td>20</td><td>95</td><td>85</td><td>98.45</td></tr></tbody></table></div></section>
+
+<section>
+
+<h2>Global Nelson Rules Analysis</h2><div class="table-container"><table class="data-table"><thead><tr><th>Rule</th><th>Description</th><th>Affected_KPIs</th><th>Flagged_Points</th><th>Affected_KPI_Rate</th></tr></thead><tbody><tr><td>Nelson Rule 1</td><td>Beyond control limits</td><td>85</td><td>181</td><td>85</td></tr>
+<tr><td>Nelson Rule 2</td><td>Same side of center line</td><td>37</td><td>836</td><td>37</td></tr>
+<tr><td>Nelson Rule 3</td><td>Increasing or decreasing trend</td><td>16</td><td>125</td><td>16</td></tr>
+<tr><td>Nelson Rule 4</td><td>Alternating pattern</td><td>13</td><td>207</td><td>13</td></tr>
+<tr><td>Nelson Rule 5</td><td>Two of three beyond 2 sigma</td><td>39</td><td>127</td><td>39</td></tr>
+<tr><td>Nelson Rule 6</td><td>Four of five beyond 1 sigma</td><td>42</td><td>497</td><td>42</td></tr>
+<tr><td>Nelson Rule 7</td><td>Fifteen points within 1 sigma</td><td>10</td><td>191</td><td>10</td></tr>
+<tr><td>Nelson Rule 8</td><td>Eight points outside 1 sigma</td><td>1</td><td>8</td><td>1</td></tr></tbody></table></div></section>
+
+<section>
+
+<h2>KPI Investigation Priorities</h2><div class="table-container"><table class="data-table"><thead><tr><th>KPI_ID</th><th>Company</th><th>Department</th><th>Process</th><th>KPI</th><th>Measurements</th><th>OOS_Count</th><th>OOS_Rate</th><th>Conformity</th><th>Individual_OOC</th><th>MR_OOC</th><th>Nelson_Flagged</th><th>Nelson_Flagged_Rate</th><th>Cpk</th><th>Ppk</th><th>Stability</th><th>Normality</th><th>Interpretation</th></tr></thead><tbody><tr><td>85</td><td>Digital Solutions</td><td>Development</td><td>Software Development</td><td>Process compliance</td><td>100</td><td>7</td><td>7</td><td>93</td><td>3</td><td>2</td><td>44</td><td>44</td><td>0.6010</td><td>0.4392</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>95</td><td>Digital Solutions</td><td>Operations</td><td>Capacity Planning</td><td>Process compliance</td><td>100</td><td>7</td><td>7</td><td>93</td><td>2</td><td>1</td><td>31</td><td>31</td><td>0.4093</td><td>0.4323</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>3</td><td>Pharma Solutions</td><td>Quality Assurance</td><td>Internal Audits</td><td>Audit compliance</td><td>100</td><td>7</td><td>7</td><td>93</td><td>3</td><td>5</td><td>4</td><td>4</td><td>0.6826</td><td>0.6299</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>37</td><td>AutoTech</td><td>Maintenance</td><td>Equipment Inspection</td><td>Process compliance</td><td>100</td><td>6</td><td>6</td><td>94</td><td>3</td><td>6</td><td>43</td><td>43</td><td>0.7097</td><td>0.5218</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>49</td><td>Global Logistics</td><td>Operations</td><td>Order Processing</td><td>Process compliance</td><td>100</td><td>6</td><td>6</td><td>94</td><td>2</td><td>4</td><td>36</td><td>36</td><td>0.6048</td><td>0.5090</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>57</td><td>Global Logistics</td><td>Quality</td><td>Service Audits</td><td>Process compliance</td><td>100</td><td>6</td><td>6</td><td>94</td><td>3</td><td>4</td><td>28</td><td>28</td><td>0.6926</td><td>0.5073</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>77</td><td>Food Quality</td><td>Logistics</td><td>Storage Management</td><td>Process compliance</td><td>100</td><td>5</td><td>5</td><td>95</td><td>1</td><td>3</td><td>53</td><td>53</td><td>0.6355</td><td>0.5390</td><td>Signals of instability</td><td>Normality not rejected</td><td>Exploratory results only</td></tr>
+<tr><td>72</td><td>Food Quality</td><td>Packaging</td><td>Label Verification</td><td>On-time completion</td><td>100</td><td>5</td><td>5</td><td>95</td><td>3</td><td>6</td><td>43</td><td>43</td><td>0.8464</td><td>0.6011</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>92</td><td>Digital Solutions</td><td>Customer Support</td><td>Issue Resolution</td><td>On-time completion</td><td>100</td><td>5</td><td>5</td><td>95</td><td>2</td><td>5</td><td>33</td><td>33</td><td>0.6988</td><td>0.5621</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr>
+<tr><td>79</td><td>Food Quality</td><td>Logistics</td><td>Cold Chain</td><td>Refrigeration temperature</td><td>100</td><td>5</td><td>5</td><td>95</td><td>3</td><td>3</td><td>6</td><td>6</td><td>0.6407</td><td>0.5314</td><td>Signals of instability</td><td>Normality rejected</td><td>Exploratory results only</td></tr></tbody></table></div></section><section><h2>Company Conformity</h2><img class="chart" src="charts/company_conformity.png" alt="Company Conformity"></section>
+<section><h2>Statistical Stability</h2><img class="chart" src="charts/statistical_stability.png" alt="Statistical Stability"></section>
+<section><h2>Normality Analysis</h2><img class="chart" src="charts/normality_analysis.png" alt="Normality Analysis"></section>
+<section><h2>Nelson Rules Analysis</h2><img class="chart" src="charts/nelson_rules.png" alt="Nelson Rules Analysis"></section>
+<section><h2>KPI Investigation Priorities</h2><img class="chart" src="charts/kpi_priorities.png" alt="KPI Investigation Priorities"></section><section>
+
+<h2>Methodological Limitations</h2>
+
+<ul>
+
+<li>
+The current QDIS dataset is synthetic and does not
+represent real companies.
+</li>
+
+<li>
+Control limits were estimated from the same
+historical observations used for Phase I analysis.
+</li>
+
+<li>
+Statistical signals do not establish confirmed
+root causes.
+</li>
+
+<li>
+Multiple Nelson Rules can flag the same
+measurement. Applying several rules increases
+the probability of false alarms.
+</li>
+
+<li>
+Shapiro-Wilk assumes independent observations.
+Temporal dependence may affect its interpretation.
+</li>
+
+<li>
+Failure to reject normality does not demonstrate
+that the underlying distribution is normal.
+</li>
+
+<li>
+Classical capability indices may be unsuitable
+for unstable or non-normal processes.
+</li>
+
+<li>
+Physical percentage boundaries must be
+distinguished from actual acceptance limits.
+</li>
+
+<li>
+The capability reference threshold of 1.33
+is a configurable QDIS methodological choice.
+</li>
+
+<li>
+The investigation ranking is based on observed
+OOS rates and Nelson flagged measurement rates,
+not on confirmed business risk or severity.
+</li>
+
+</ul>
+
+</section>
+
+</main>
+
+<footer>
+
+QDIS - Quality &amp; Data Intelligence System |
+Statistical Quality Report | Version 1.0
+
+</footer>
+
+</body>
+
+</html>

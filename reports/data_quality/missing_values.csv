@@ -1,0 +1,5 @@
+﻿Table,Column,Field Type,Total Missing,Expected Missing,Unexpected Missing,Result
+processes,description,Optional,50,50,0,PASS
+measurements,notes,Optional,10000,10000,0,PASS
+non_conformities,closed_date,Conditional,93,93,0,PASS
+capa,closed_date,Conditional,63,63,0,PASS

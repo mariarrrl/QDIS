@@ -1,0 +1,170 @@
+﻿capa_id,nc_id,opened_date,label_available_date,company_name,department_name,process_name,severity,action_type,planned_duration,nc_age_at_opening,opening_month,opening_weekday,target_delay
+1,3,2026-02-04,2026-02-09,Pharma Solutions,Quality Assurance,Document Control,Critical,Corrective,7,1,2,2,0
+2,3,2026-02-04,2026-02-12,Pharma Solutions,Quality Assurance,Document Control,Critical,Preventive,7,1,2,2,1
+3,4,2026-02-17,2026-03-05,Pharma Solutions,Quality Assurance,Document Control,High,Corrective,15,0,2,1,1
+4,4,2026-02-17,2026-03-05,Pharma Solutions,Quality Assurance,Document Control,High,Preventive,15,0,2,1,1
+5,6,2026-02-17,2026-03-20,Pharma Solutions,Quality Assurance,Internal Audits,Medium,Corrective,30,3,2,1,1
+6,8,2026-02-27,2026-03-15,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,2,4,1
+7,8,2026-02-27,2026-03-15,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,2,4,1
+8,9,2026-02-28,2026-03-18,Pharma Solutions,Quality Assurance,Internal Audits,Medium,Corrective,30,0,2,5,0
+9,10,2026-04-03,2026-04-19,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,4,1
+10,10,2026-04-03,2026-04-05,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,4,0
+11,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Corrective,15,0,4,2,1
+12,11,2026-04-08,2026-04-24,Pharma Solutions,Quality Assurance,Internal Audits,High,Preventive,15,0,4,2,1
+13,12,2026-04-08,2026-04-14,Pharma Solutions,Quality Assurance,Internal Audits,Low,Corrective,60,1,4,2,0
+14,13,2026-03-20,2026-04-20,Pharma Solutions,Quality Control,Laboratory Testing,Medium,Corrective,30,3,3,4,1
+15,19,2026-03-25,2026-04-25,Pharma Solutions,Quality Control,Sample Management,Medium,Corrective,30,1,3,2,1
+16,20,2026-04-11,2026-04-27,Pharma Solutions,Production,Manufacturing,High,Corrective,15,2,4,5,1
+17,20,2026-04-11,2026-04-20,Pharma Solutions,Production,Manufacturing,High,Preventive,15,2,4,5,0
+18,21,2026-02-02,2026-04-04,Pharma Solutions,Production,Manufacturing,Low,Corrective,60,1,2,0,1
+19,23,2026-01-22,2026-02-14,Pharma Solutions,Production,Batch Processing,Medium,Corrective,30,2,1,3,0
+20,26,2026-03-12,2026-04-12,Pharma Solutions,Production,Batch Processing,Medium,Corrective,30,0,3,3,1
+21,27,2026-04-08,2026-04-24,Pharma Solutions,Production,Batch Processing,High,Corrective,15,3,4,2,1
+22,27,2026-04-08,2026-04-12,Pharma Solutions,Production,Batch Processing,High,Preventive,15,3,4,2,0
+23,28,2026-01-09,2026-02-16,Pharma Solutions,Production,Batch Processing,Low,Corrective,60,0,1,4,0
+24,30,2026-03-16,2026-04-16,Pharma Solutions,Validation,Equipment Qualification,Medium,Corrective,30,0,3,0,1
+25,31,2026-01-13,2026-01-29,Pharma Solutions,Validation,Equipment Qualification,High,Corrective,15,1,1,1,1
+26,31,2026-01-13,2026-01-29,Pharma Solutions,Validation,Equipment Qualification,High,Preventive,15,1,1,1,1
+27,32,2026-01-20,2026-02-20,Pharma Solutions,Validation,Process Validation,Medium,Corrective,30,2,1,1,1
+28,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Corrective,7,3,4,5,1
+29,37,2026-04-04,2026-04-12,Pharma Solutions,Maintenance,Corrective Maintenance,Critical,Preventive,7,3,4,5,1
+30,40,2026-03-15,2026-03-31,Pharma Solutions,Maintenance,Corrective Maintenance,High,Corrective,15,1,3,6,1
+31,40,2026-03-15,2026-03-31,Pharma Solutions,Maintenance,Corrective Maintenance,High,Preventive,15,1,3,6,1
+32,42,2026-02-08,2026-02-14,AutoTech,Production,Welding,Medium,Corrective,30,2,2,6,0
+33,43,2026-02-09,2026-03-12,AutoTech,Production,Welding,Medium,Corrective,30,1,2,0,1
+34,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Corrective,7,2,4,2,1
+35,44,2026-04-01,2026-04-09,AutoTech,Production,Welding,Critical,Preventive,7,2,4,2,1
+36,45,2026-04-02,2026-05-03,AutoTech,Production,Welding,Medium,Corrective,30,2,4,3,1
+37,46,2026-01-12,2026-03-14,AutoTech,Production,Welding,Low,Corrective,60,3,1,0,1
+38,47,2026-03-06,2026-03-12,AutoTech,Production,Welding,Critical,Corrective,7,2,3,4,0
+39,47,2026-03-06,2026-03-14,AutoTech,Production,Welding,Critical,Preventive,7,2,3,4,1
+40,48,2026-03-13,2026-03-29,AutoTech,Production,Welding,High,Corrective,15,0,3,4,1
+41,48,2026-03-13,2026-03-29,AutoTech,Production,Welding,High,Preventive,15,0,3,4,1
+42,51,2026-01-30,2026-02-15,AutoTech,Quality,Defect Management,High,Corrective,15,3,1,4,1
+43,51,2026-01-30,2026-02-15,AutoTech,Quality,Defect Management,High,Preventive,15,3,1,4,1
+44,52,2026-02-22,2026-04-24,AutoTech,Quality,Defect Management,Low,Corrective,60,0,2,6,1
+45,53,2026-02-26,2026-03-04,AutoTech,Engineering,Product Design,High,Corrective,15,1,2,3,0
+46,53,2026-02-26,2026-03-14,AutoTech,Engineering,Product Design,High,Preventive,15,1,2,3,1
+47,54,2026-02-01,2026-04-03,AutoTech,Engineering,Process Engineering,Low,Corrective,60,0,2,6,1
+48,56,2026-04-06,2026-04-11,AutoTech,Logistics,Inventory Management,Critical,Corrective,7,2,4,0,0
+49,56,2026-04-06,2026-04-14,AutoTech,Logistics,Inventory Management,Critical,Preventive,7,2,4,0,1
+50,57,2026-04-06,2026-06-06,AutoTech,Logistics,Inventory Management,Low,Corrective,60,0,4,0,1
+51,62,2026-01-04,2026-02-04,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,1,1,6,1
+52,63,2026-02-28,2026-03-16,AutoTech,Maintenance,Equipment Inspection,High,Corrective,15,0,2,5,1
+53,63,2026-02-28,2026-03-16,AutoTech,Maintenance,Equipment Inspection,High,Preventive,15,0,2,5,1
+54,65,2026-03-21,2026-03-30,AutoTech,Maintenance,Equipment Inspection,High,Corrective,15,3,3,5,0
+55,65,2026-03-21,2026-04-06,AutoTech,Maintenance,Equipment Inspection,High,Preventive,15,3,3,5,1
+56,66,2026-03-29,2026-04-18,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,2,3,6,0
+57,67,2026-03-31,2026-04-11,AutoTech,Maintenance,Equipment Inspection,Medium,Corrective,30,3,3,1,0
+58,68,2026-03-02,2026-03-12,AutoTech,Maintenance,Equipment Inspection,High,Corrective,15,1,3,0,0
+59,68,2026-03-02,2026-03-18,AutoTech,Maintenance,Equipment Inspection,High,Preventive,15,1,3,0,1
+60,69,2026-03-24,2026-04-09,AutoTech,Maintenance,Equipment Inspection,High,Corrective,15,2,3,1,1
+61,69,2026-03-24,2026-04-08,AutoTech,Maintenance,Equipment Inspection,High,Preventive,15,2,3,1,0
+62,70,2026-02-16,2026-02-20,AutoTech,Maintenance,Machine Repair,High,Corrective,15,3,2,0,0
+63,70,2026-02-16,2026-02-25,AutoTech,Maintenance,Machine Repair,High,Preventive,15,3,2,0,0
+64,72,2026-01-27,2026-02-27,AutoTech,Maintenance,Machine Repair,Medium,Corrective,30,1,1,1,1
+65,75,2026-02-22,2026-02-24,Global Logistics,Transport,Route Planning,High,Corrective,15,3,2,6,0
+66,75,2026-02-22,2026-03-10,Global Logistics,Transport,Route Planning,High,Preventive,15,3,2,6,1
+67,77,2026-02-02,2026-03-05,Global Logistics,Transport,Route Planning,Medium,Corrective,30,0,2,0,1
+68,78,2026-02-21,2026-03-09,Global Logistics,Transport,Delivery Management,High,Corrective,15,0,2,5,1
+69,78,2026-02-21,2026-03-09,Global Logistics,Transport,Delivery Management,High,Preventive,15,0,2,5,1
+70,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Corrective,7,2,3,5,0
+71,80,2026-03-28,2026-03-29,Global Logistics,Transport,Delivery Management,Critical,Preventive,7,2,3,5,0
+72,81,2026-04-01,2026-05-15,Global Logistics,Transport,Delivery Management,Low,Corrective,60,1,4,2,0
+73,83,2026-01-30,2026-03-02,Global Logistics,Warehouse,Goods Reception,Medium,Corrective,30,2,1,4,1
+74,84,2026-03-13,2026-03-21,Global Logistics,Warehouse,Goods Reception,Critical,Corrective,7,3,3,4,1
+75,84,2026-03-13,2026-03-18,Global Logistics,Warehouse,Goods Reception,Critical,Preventive,7,3,3,4,0
+76,85,2026-03-16,2026-03-20,Global Logistics,Warehouse,Goods Reception,Medium,Corrective,30,1,3,0,0
+77,87,2026-03-26,2026-04-26,Global Logistics,Warehouse,Order Picking,Medium,Corrective,30,2,3,3,1
+78,89,2026-01-29,2026-03-01,Global Logistics,Operations,Order Processing,Medium,Corrective,30,2,1,3,1
+79,90,2026-02-02,2026-02-18,Global Logistics,Operations,Order Processing,High,Corrective,15,2,2,0,1
+80,90,2026-02-02,2026-02-18,Global Logistics,Operations,Order Processing,High,Preventive,15,2,2,0,1
+81,92,2026-04-03,2026-06-03,Global Logistics,Operations,Order Processing,Low,Corrective,60,3,4,4,1
+82,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Corrective,7,0,4,3,1
+83,93,2026-04-09,2026-04-17,Global Logistics,Operations,Order Processing,Critical,Preventive,7,0,4,3,1
+84,94,2026-02-22,2026-02-23,Global Logistics,Operations,Resource Planning,Critical,Corrective,7,3,2,6,0
+85,94,2026-02-22,2026-03-02,Global Logistics,Operations,Resource Planning,Critical,Preventive,7,3,2,6,1
+86,95,2026-02-22,2026-03-25,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,1,2,6,1
+87,96,2026-03-03,2026-04-03,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,1,3,1,1
+88,97,2026-04-09,2026-05-10,Global Logistics,Operations,Resource Planning,Medium,Corrective,30,2,4,3,1
+89,100,2026-02-02,2026-02-04,Global Logistics,Customer Service,Customer Support,Medium,Corrective,30,3,2,0,0
+90,101,2026-02-26,2026-03-29,Global Logistics,Customer Service,Customer Support,Medium,Corrective,30,3,2,3,1
+91,102,2026-02-23,2026-03-26,Global Logistics,Customer Service,Customer Support,Medium,Corrective,30,3,2,0,1
+92,103,2026-03-07,2026-03-23,Global Logistics,Customer Service,Customer Support,High,Corrective,15,1,3,5,1
+93,103,2026-03-07,2026-03-21,Global Logistics,Customer Service,Customer Support,High,Preventive,15,1,3,5,0
+94,104,2026-01-20,2026-02-02,Global Logistics,Quality,Service Audits,High,Corrective,15,2,1,1,0
+95,104,2026-01-20,2026-02-05,Global Logistics,Quality,Service Audits,High,Preventive,15,2,1,1,1
+96,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Corrective,7,1,4,6,1
+97,107,2026-04-05,2026-04-13,Global Logistics,Quality,Service Audits,Critical,Preventive,7,1,4,6,1
+98,109,2026-04-09,2026-06-09,Global Logistics,Quality,Service Audits,Low,Corrective,60,2,4,3,1
+99,111,2026-02-20,2026-03-23,Global Logistics,Quality,Incident Management,Medium,Corrective,30,1,2,4,1
+100,112,2026-01-22,2026-02-07,Food Quality,Food Safety,Hygiene Control,Medium,Corrective,30,1,1,3,0
+101,113,2026-03-03,2026-03-19,Food Quality,Food Safety,Hygiene Control,High,Corrective,15,1,3,1,1
+102,113,2026-03-03,2026-03-19,Food Quality,Food Safety,Hygiene Control,High,Preventive,15,1,3,1,1
+103,114,2026-03-22,2026-04-07,Food Quality,Food Safety,Hygiene Control,High,Corrective,15,0,3,6,1
+104,114,2026-03-22,2026-04-07,Food Quality,Food Safety,Hygiene Control,High,Preventive,15,0,3,6,1
+105,115,2026-03-27,2026-04-27,Food Quality,Food Safety,Hygiene Control,Medium,Corrective,30,1,3,4,1
+106,116,2026-02-23,2026-02-28,Food Quality,Food Safety,Contamination Control,High,Corrective,15,2,2,0,0
+107,116,2026-02-23,2026-03-08,Food Quality,Food Safety,Contamination Control,High,Preventive,15,2,2,0,0
+108,119,2026-01-29,2026-02-01,Food Quality,Production,Food Processing,Medium,Corrective,30,3,1,3,0
+109,121,2026-01-31,2026-03-03,Food Quality,Production,Mixing,Medium,Corrective,30,0,1,5,1
+110,122,2026-02-20,2026-03-23,Food Quality,Production,Mixing,Medium,Corrective,30,0,2,4,1
+111,124,2026-03-11,2026-03-17,Food Quality,Production,Mixing,High,Corrective,15,3,3,2,0
+112,124,2026-03-11,2026-03-27,Food Quality,Production,Mixing,High,Preventive,15,3,3,2,1
+113,125,2026-04-05,2026-06-05,Food Quality,Production,Mixing,Low,Corrective,60,3,4,6,1
+114,129,2026-03-21,2026-05-21,Food Quality,Packaging,Product Packaging,Low,Corrective,60,3,3,5,1
+115,130,2026-03-22,2026-05-22,Food Quality,Packaging,Product Packaging,Low,Corrective,60,1,3,6,1
+116,132,2026-01-03,2026-01-13,Food Quality,Packaging,Label Verification,High,Corrective,15,2,1,5,0
+117,132,2026-01-03,2026-01-19,Food Quality,Packaging,Label Verification,High,Preventive,15,2,1,5,1
+118,134,2026-03-10,2026-03-26,Food Quality,Packaging,Label Verification,High,Corrective,15,3,3,1,1
+119,134,2026-03-10,2026-03-26,Food Quality,Packaging,Label Verification,High,Preventive,15,3,3,1,1
+120,135,2026-03-28,2026-04-23,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,3,5,0
+121,136,2026-04-07,2026-06-07,Food Quality,Packaging,Label Verification,Low,Corrective,60,3,4,1,1
+122,138,2026-04-10,2026-05-28,Food Quality,Quality Control,Product Testing,Low,Corrective,60,2,4,4,0
+123,139,2026-01-07,2026-01-15,Food Quality,Quality Control,Temperature Control,Critical,Corrective,7,0,1,2,1
+124,139,2026-01-07,2026-01-15,Food Quality,Quality Control,Temperature Control,Critical,Preventive,7,0,1,2,1
+125,140,2026-02-01,2026-04-03,Food Quality,Quality Control,Temperature Control,Low,Corrective,60,3,2,6,1
+126,142,2026-04-07,2026-05-08,Food Quality,Quality Control,Temperature Control,Medium,Corrective,30,3,4,1,1
+127,144,2026-01-28,2026-02-13,Food Quality,Logistics,Storage Management,High,Corrective,15,0,1,2,1
+128,144,2026-01-28,2026-02-13,Food Quality,Logistics,Storage Management,High,Preventive,15,0,1,2,1
+129,145,2026-03-03,2026-04-03,Food Quality,Logistics,Storage Management,Medium,Corrective,30,0,3,1,1
+130,149,2026-01-03,2026-03-05,Food Quality,Logistics,Cold Chain,Low,Corrective,60,0,1,5,1
+131,150,2026-02-06,2026-03-09,Food Quality,Logistics,Cold Chain,Medium,Corrective,30,1,2,4,1
+132,151,2026-03-17,2026-04-17,Food Quality,Logistics,Cold Chain,Medium,Corrective,30,0,3,1,1
+133,152,2026-03-24,2026-03-25,Food Quality,Logistics,Cold Chain,High,Corrective,15,1,3,1,0
+134,152,2026-03-24,2026-04-09,Food Quality,Logistics,Cold Chain,High,Preventive,15,1,3,1,1
+135,153,2026-02-01,2026-04-03,Food Quality,Logistics,Cold Chain,Low,Corrective,60,0,2,6,1
+136,154,2026-02-25,2026-04-27,Food Quality,Logistics,Cold Chain,Low,Corrective,60,2,2,2,1
+137,156,2026-03-24,2026-03-29,Food Quality,Logistics,Cold Chain,High,Corrective,15,1,3,1,0
+138,156,2026-03-24,2026-04-09,Food Quality,Logistics,Cold Chain,High,Preventive,15,1,3,1,1
+139,158,2026-03-08,2026-04-08,Digital Solutions,IT,System Monitoring,Medium,Corrective,30,3,3,6,1
+140,161,2026-02-13,2026-03-16,Digital Solutions,Development,Software Development,Medium,Corrective,30,3,2,4,1
+141,162,2026-02-17,2026-03-05,Digital Solutions,Development,Software Development,High,Corrective,15,2,2,1,1
+142,162,2026-02-17,2026-03-01,Digital Solutions,Development,Software Development,High,Preventive,15,2,2,1,0
+143,164,2026-03-13,2026-03-21,Digital Solutions,Development,Software Development,Critical,Corrective,7,2,3,4,1
+144,164,2026-03-13,2026-03-21,Digital Solutions,Development,Software Development,Critical,Preventive,7,2,3,4,1
+145,165,2026-03-12,2026-03-26,Digital Solutions,Development,Software Development,High,Corrective,15,0,3,3,0
+146,165,2026-03-12,2026-03-28,Digital Solutions,Development,Software Development,High,Preventive,15,0,3,3,1
+147,166,2026-04-10,2026-05-06,Digital Solutions,Development,Software Development,Medium,Corrective,30,3,4,4,0
+148,167,2026-04-08,2026-06-08,Digital Solutions,Development,Software Development,Low,Corrective,60,0,4,2,1
+149,169,2026-04-02,2026-05-03,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,0,4,3,1
+150,170,2026-04-09,2026-05-10,Digital Solutions,Customer Support,Ticket Management,Medium,Corrective,30,1,4,3,1
+151,171,2026-02-27,2026-04-29,Digital Solutions,Customer Support,Issue Resolution,Low,Corrective,60,0,2,4,1
+152,174,2026-02-14,2026-03-02,Digital Solutions,Customer Support,Issue Resolution,High,Corrective,15,2,2,5,1
+153,174,2026-02-14,2026-03-02,Digital Solutions,Customer Support,Issue Resolution,High,Preventive,15,2,2,5,1
+154,175,2026-03-15,2026-05-15,Digital Solutions,Customer Support,Issue Resolution,Low,Corrective,60,1,3,6,1
+155,176,2026-03-19,2026-03-27,Digital Solutions,Customer Support,Issue Resolution,Critical,Corrective,7,0,3,3,1
+156,176,2026-03-19,2026-03-27,Digital Solutions,Customer Support,Issue Resolution,Critical,Preventive,7,0,3,3,1
+157,177,2026-04-02,2026-04-11,Digital Solutions,Operations,Service Delivery,Medium,Corrective,30,0,4,3,0
+158,178,2026-01-06,2026-01-13,Digital Solutions,Operations,Capacity Planning,Critical,Corrective,7,3,1,1,0
+159,178,2026-01-06,2026-01-14,Digital Solutions,Operations,Capacity Planning,Critical,Preventive,7,3,1,1,1
+160,179,2026-01-19,2026-02-19,Digital Solutions,Operations,Capacity Planning,Medium,Corrective,30,1,1,0,1
+161,181,2026-03-26,2026-04-11,Digital Solutions,Operations,Capacity Planning,High,Corrective,15,2,3,3,1
+162,181,2026-03-26,2026-04-11,Digital Solutions,Operations,Capacity Planning,High,Preventive,15,2,3,3,1
+163,182,2026-04-02,2026-06-02,Digital Solutions,Operations,Capacity Planning,Low,Corrective,60,1,4,3,1
+164,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Corrective,7,0,4,4,1
+165,183,2026-04-03,2026-04-11,Digital Solutions,Operations,Capacity Planning,Critical,Preventive,7,0,4,4,1
+166,184,2026-04-09,2026-05-10,Digital Solutions,Operations,Capacity Planning,Medium,Corrective,30,3,4,3,1
+167,186,2026-01-15,2026-02-15,Digital Solutions,Quality,Quality Assurance,Medium,Corrective,30,1,1,3,1
+168,187,2026-01-19,2026-01-20,Digital Solutions,Quality,Quality Assurance,High,Corrective,15,2,1,0,0
+169,187,2026-01-19,2026-02-04,Digital Solutions,Quality,Quality Assurance,High,Preventive,15,2,1,0,1

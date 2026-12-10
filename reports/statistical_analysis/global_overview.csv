@@ -1,0 +1,18 @@
+"Metric","Value"
+"Successfully analyzed KPIs",100
+"Failed analyses",0
+"Total measurements",10000
+"KPIs with instability signals",97
+"KPIs without implemented SPC signals",3
+"Normality rejected",82
+"Normality not rejected",18
+"Cpk threshold met",0
+"Ppk threshold met",0
+"Exploratory interpretation",99
+"Conditional capability assessment",1
+"Specification-evaluated measurements",10000
+"Total OOS measurements",187
+"Observed conformity (%)",98.13
+"Individual OOC measurements",181
+"Moving Range OOC signals",259
+"Nelson flagged measurements",1726

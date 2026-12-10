@@ -1,0 +1,17 @@
+﻿Table,Rule,Checked,Valid,Invalid,Validity %,Result
+measurements,Valid measurement_date format,10000,10000,0,100.0,PASS
+non_conformities,Valid detected_date format,187,187,0,100.0,PASS
+non_conformities,Valid closed_date format,94,94,0,100.0,PASS
+capa,Valid opened_date format,169,169,0,100.0,PASS
+capa,Valid due_date format,169,169,0,100.0,PASS
+capa,Valid closed_date format,106,106,0,100.0,PASS
+measurements,No future measurements,10000,10000,0,100.0,PASS
+non_conformities,No future NC detection,187,187,0,100.0,PASS
+non_conformities,Closure after detection,94,94,0,100.0,PASS
+non_conformities,No future NC closure,94,94,0,100.0,PASS
+non_conformities,Consistent NC closure status,187,187,0,100.0,PASS
+capa,No future CAPA opening,169,169,0,100.0,PASS
+capa,Due date after opening,169,169,0,100.0,PASS
+capa,Closure after opening,106,106,0,100.0,PASS
+capa,No future CAPA closure,106,106,0,100.0,PASS
+capa,Consistent CAPA closure status,169,169,0,100.0,PASS
